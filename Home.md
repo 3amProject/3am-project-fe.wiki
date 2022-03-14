@@ -79,3 +79,5 @@
             - 배송 상품 정보 ( 주문 날짜, 배송 날짜, 상품명, 가격, 수량, 총 수량, 총 가격 )
 
 ## 8. 프로젝트 계획
+
+[WIKI - PLAN](https://github.com/3amProject/3am-project-fe/wiki/Plan)
